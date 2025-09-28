@@ -263,7 +263,7 @@ section {
 
 .photos {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: 1fr 1fr 1fr;
   gap: 3.2rem;
 
   img {
@@ -500,8 +500,6 @@ section {
     padding: 1.5rem 0 0 0;
   }
 
-
-
   .photo-heading > h2 {
     font-size: 1.6rem;
   }
@@ -520,7 +518,7 @@ section {
   .bugger-icon img {
     width: 1.8rem;
     height: auto;
-    cursor: pointer;  
+    cursor: pointer;
   }
 
   /* Photography layout - stack filters above photos */
@@ -549,20 +547,13 @@ section {
     /* backdrop-filter: blur(100px); */
 
     transition: all 0.3s ease-in-out;
-   
   }
 
- 
-
-
-
-
- 
   .photo-categories.hidden {
     opacity: 1;
     visibility: visible;
   }
-.photo-categories.hidden .toggle::before {
+  .photo-categories.hidden .toggle::before {
     content: '\2716';
     top: 3%;
     right: 5%;
@@ -570,7 +561,7 @@ section {
     font-size: 2rem;
     cursor: pointer;
   }
-  }
+
   .filter {
     min-width: 180px;
     flex-shrink: 0;
