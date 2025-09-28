@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BEJAMAS</title>
+    <script defer src="app.js"></script>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="https://fav.farm/🎈" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <!-- header -->
+      <section>
+        <header>
+          <div class="nav">
+            <img src="/assets/Group 12.png"  alt="logo" />
+            <nav class="nav-links">
+              <ul>
+                <li><a href="#"><img src="/assets/Group 3.1.png" alt="cart-img"></a></li>
+              </ul>
+            </nav>
+          </div>
+        </header>
+      </section>
+
+      <!-- Hero / Featured Product -->
+
+      <section class="hero">
+        <div class="hero-heading">
+          <h1>Samurai King Resting</h1>
+          <a href="#" class="add-to-cart responsive-cart"> ADD TO CART</a>
+        </div>
+        <article><img src="/assets/Group 44 (1).png" alt="a dog" /></article>
+      </section>
+
+      <section class="about">
+        <div class="about-details">
+          <div class="about-text">
+            <h3>About the Samurai King Resting</h3>
+
+            <h3 class="about-title">Pets</h3>
+            <p class="about-paragraph">
+              So how did the classical Latin become so incoherent? According to
+              McClintock, a 15th century typesetter likely scrambled part of
+              Cicero's De Finibus in order to provide placeholder text to mockup
+              various fonts for a type specimen book.So how did the classical
+              Latin become so incoherent? According to McClintock, a 15th
+              century typesetter likely scrambled part of Cicero's De Finibus in
+              order to provide placeholder text to mockup various fonts for a
+              type specimen book.So how did the classical Latin become so
+              incoherent? According to McClintock.
+            </p>
+          </div>
+          <div class="about-content">
+            <h3>People also buy</h3>
+            <ul class="details-picture">
+              <li>
+                <img src="/assets/Rectangle 10.png" alt="details picture" />
+              </li>
+              <li>
+                <img src="/assets/Rectangle 10.1.png" alt="details picture" />
+              </li>
+              <li>
+                <img src="/assets/Rectangle 10.2.png" alt="details picture" />
+              </li>
+            </ul>
+            <div class="details-text">
+              <h3>Details</h3>
+              <p>Size: 1020 x 1020 pixel</p>
+              <p>Size: 15 mb</p>
+            </div>
+          </div>
+        </div>
+     </section>
+
+        <!-- photography -->
+      </section>
+      <section class="photography">
+        <div class="photo-heading">
+          <h2>Photography / <span>Premium Photos</span></h2>
+          
+          <div class="photo-sort">
+            <label for="sort">↥↧ Sort By</label>
+            <select id="sort">
+              <option>Price</option>
+            </select>
+          </div>
+          <button onclick="toggleMenu()" class="bugger-icon"><img src="/assets/Group 31.png" alt="hand-bugger"></button>
+        </div>
+
+        <div class="photo-sec">
+          <aside class="photo-categories ">
+            <div class="filter category-filter">
+             
+              <h3>Category</h3>
+              <button onclick="closeToggleMenu()" class="toggle "></button>
+              <ul>
+                <li><input type="checkbox"  /> People</li>
+                <li><input type="checkbox" /> Premium</li>
+                <li><input type="checkbox" /> Pets</li>
+                <li><input type="checkbox" /> Food</li>
+                <li><input type="checkbox" /> Landmarks</li>
+                <li><input type="checkbox" /> Cities</li>
+                <li><input type="checkbox" /> Nature</li>
+              </ul>
+            </div>
+            <div class=" filter price-filter">
+              <h3>Price Range</h3>
+              <ul>
+                <li><input type="checkbox" /> Lower than $20</li>
+                <li><input type="checkbox" /> $20 - $100</li>
+                <li><input type="checkbox" /> $100 - $200</li>
+                <li><input type="checkbox" /> More than $200</li>
+              </ul>
+            </div>
+          </aside>
+
+          <div class="photos">
+            <div class="img-info">
+             <div class="cat-img best">
+                <img src="/assets/Rectangle 10.2.png" alt="images" />
+            </div>
+            
+              <p class="img-cat">People</p>
+              <p class="img-head">Read Bench</p>
+              <p class="price"><span class="dollar">$</span>3.89</p>
+            </div>
+            <div class="img-info">
+               <div class="cat-img">
+                <img src="/assets/Rectangle 10.png" alt="images" />
+            </div>
+             
+              <p class="img-cat">Food</p>
+              <p class="img-head">Egg Balloon</p>
+              <p class="price"><span class="dollar">$</span>3.89</p>
+            </div>
+            <div class="img-info">
+              <div class="cat-img">
+                <img src="/assets/Rectangle 10.1.png" alt="images" />
+            </div>
+              <p class="img-cat">Food</p>
+              <p class="img-head">Egg Balloon</p>
+              <p class="price"><span class="dollar">$</span>3.89</p>
+            </div>
+            <div class="img-info">
+             <div class="cat-img">
+                <img src="/assets/Rectangle 10.2.png" alt="images" />
+            </div>
+              <p class="img-cat">People</p>
+              <p class="img-head">Man</p>
+              <p class="price"><span class="dollar">$</span>3.89</p>
+            </div>
+            <div class="img-info">
+             <div class="cat-img">
+                <img src="/assets/Rectangle 10.png" alt="images" />
+            </div>
+              <p class="img-cat">Land</p>
+              <p class="img-head">Architecture</p>
+              <p class="price"><span class="dollar">$</span>3.89</p>
+            </div>
+            <div class="img-info">
+              <div class="cat-img">
+                <img src="/assets/Rectangle 10.2.png" alt="images" />
+            </div>
+             
+              <p class="img-cat">people</p>
+              <p class="img-head">Architecture</p>
+              <p class="price"><span class="dollar">$</span>3.89</p>
+            </div>
+            <nav class="pagination">
+          <a href="#" class="navigate arrow"><</a>
+          <a href="#" class="navigate">1</a>
+          <a href="#" class="navigate">2</a>
+          <a href="#" class="navigate active">3</a>
+          <a href="#" class="navigate">4</a>
+          <a href="#" class="navigate arrow">></a>
+        </nav>
+          </div>
+          
+        </div>
+      </section>
+     
+    </div>
+  </body>
+</html>
